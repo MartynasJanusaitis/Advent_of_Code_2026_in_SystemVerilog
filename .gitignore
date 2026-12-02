@@ -1,0 +1,5 @@
+# Verilator build directories
+obj_dir/
+
+# Personal Advent of Code inputs
+input.txt
