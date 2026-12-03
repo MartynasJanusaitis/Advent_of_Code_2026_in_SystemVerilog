@@ -1,6 +1,6 @@
 # Advent of Code 2026 in SystemVerilog
 
-Advent of Code 2026 solutions written in SystemVerilog and run with Verilator.
+[Advent of Code 2026](https://adventofcode.com/2026) solutions written in SystemVerilog and run with Verilator.
 
 ## Useful commands
 
