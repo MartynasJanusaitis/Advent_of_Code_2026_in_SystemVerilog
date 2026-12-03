@@ -7,7 +7,7 @@ Advent of Code 2026 solutions written in SystemVerilog and run with Verilator.
 Commands should be run from each day's individual folder.
 
 Compiling the SystemVerilog code.
-`verilator --binary --top-module solution solution.sv`
+`verilator --binary -j 0 --top-module solution solution.sv`
 
 Testing the example from the problem.
 `./obj_dir/Vsolution +input=sample.txt`
